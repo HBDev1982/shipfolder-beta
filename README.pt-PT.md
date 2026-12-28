@@ -17,7 +17,7 @@ Aplicação nativa para Mac que liga projetos Xcode ao App Store Connect atravé
 ## Estado atual e beta privada
 Em desenvolvimento ativo (já testado no envio de conteúdos de uma app própria para conta real; estatísticas e relatórios em validação). A beta privada no TestFlight é gratuita, inclui funcionalidades Pro durante o teste e destina-se a um grupo reduzido de developers iOS/macOS.
 
-- Inscrição: [FORM_LINK]
+- Inscrição: https://docs.google.com/forms/d/e/1FAIpQLScHA7u2naZl7hB35mx0Jmi0oOfyfzK5pS5ds1gIafSBZ6UBnQ/viewform?usp=header
 
 ## Capturas (dados fictícios)
 - `docs/01_biblioteca.png` — Biblioteca com várias apps, problemas na pasta e estado do App Store Connect
