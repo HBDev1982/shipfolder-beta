@@ -17,7 +17,7 @@ Native Mac app that connects Xcode projects to App Store Connect through Apple's
 ## Current status & private beta
 Under active development (already used to push one of my own apps' content to a real App Store Connect account; analytics and reports are still being validated with real data). The private TestFlight beta is free, includes Pro features during the testing window, and is capped for a small group of iOS/macOS developers.
 
-- Apply for beta access: [FORM_LINK]
+- Apply for beta access: https://docs.google.com/forms/d/e/1FAIpQLScHA7u2naZl7hB35mx0Jmi0oOfyfzK5pS5ds1gIafSBZ6UBnQ/viewform?usp=header
 
 ## Screenshots (sample data)
 - `docs/01_library.png` — Multi-app library, validation issues, and App Store Connect sync status
